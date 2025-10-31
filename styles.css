@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+
+}
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: powderblue;
+    border: #4CAF50 2px solid;
+}
+#name {
+    color: #4CAF50;
+    font-size: 24px;
+    text-align: center;
+}
+img {
+    display: block;
+    margin:  auto;
+    border-radius: 100%;
+    
+}
+#bio {
+    font-size: 16px;
+    color: #333;
+    text-align: center;
+    margin-top: 10px;
+}
+h2 {
+    color: #4CAF50;
+    font-size: 20px;
+    margin-top: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    margin: auto    ;
+    padding: 10px;
+    text-align: center;
+}
+#Field{
+    color: burlywood;
+    font-weight: bold;
+
+}
+thead {
+    background-color: #4CAF50;
+    color: white;
+}
+#details {
+    color: #0a36e8;
+}
+#Btech {
+    color: #8f6464;
+    font-weight: bold;
+}
+#button {
+    background-color: #15e91c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #4CAF50;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
